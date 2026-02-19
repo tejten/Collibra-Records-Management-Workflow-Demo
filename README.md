@@ -33,7 +33,7 @@ This repository packages a **Collibra workflow based records management (RM) dem
 
 ## Workflow variants
 
-### 1) Initiator Assigned (recommended for your current tenant)
+### 1) Initiator Assigned 
 
 File: `workflows/dxr_rm_triage_disposition_v4_initiator_assigned.bpmn20.xml`
 
