@@ -1,4 +1,4 @@
-# Collibra RM Workflow Demo (DXR / JSOC)
+# Collibra RM Workflow Demo
 
 This repository packages a **Collibra workflow based records management (RM) demo** for unstructured files synced from Data X-Ray (DXR).
 
